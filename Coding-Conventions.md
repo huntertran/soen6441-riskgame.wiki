@@ -45,7 +45,7 @@ Name for understand. When naming anything in your source code, please think it c
 ## 2.1. Indentation
 <a id="markdown-indentation" name="indentation"></a>
 
-Use 4 spaces for indentation. The battle between tab vs space are continues, but for the sake of cross-platform IDE, please use spaces as Google chosen to use in all of their Java project.
+Use 4 spaces for indentation. The battle between tab vs space is on going, but for the sake of cross-platform IDE, please use spaces as Google chosen to use in all of their Java projects.
 
 > Eclipse default use tab character for indentation. To correct, set as follow:
 >
