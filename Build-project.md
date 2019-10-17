@@ -31,7 +31,7 @@ mvn javadoc:javadoc
 
 The javadoc files will be generated at `\target\site\apidocs`
 
-> Copy this folder to `\docs` to update Github pages for javadocs
+> Copy this folder to `\docs` to update Github pages for javadoc
 >
 > We are working on automatically target the `\docs` folder on each build
 

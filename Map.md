@@ -1,6 +1,6 @@
 # Map and Map format
 
-below is the map definiion by yura at [http://domination.sourceforge.net/makemaps.shtml](http://domination.sourceforge.net/makemaps.shtml)
+below is the map definition by yura at [http://domination.sourceforge.net/makemaps.shtml](http://domination.sourceforge.net/makemaps.shtml)
 
 THE MAP FILE (board.map)
 

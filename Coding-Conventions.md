@@ -4,18 +4,17 @@ The most important rules as follow:
 
 <!-- TOC -->
 
-- [1. Naming](#1-naming)
-- [2. Formatting](#2-formatting)
-    - [2.1. Indentation](#21-indentation)
-    - [2.2. Braces](#22-braces)
-    - [2.3. Line break](#23-line-break)
-    - [2.4. Comment and javadocs](#24-comment-and-javadocs)
-    - [2.5. Miscellaneous](#25-miscellaneous)
+- [Naming](#naming)
+- [Formatting](#formatting)
+    - [Indentation](#indentation)
+    - [Braces](#braces)
+    - [Line break](#line-break)
+    - [Comment and javadoc](#comment-and-javadoc)
+    - [Miscellaneous](#miscellaneous)
 
 <!-- /TOC -->
 
 # 1. Naming
-<a id="markdown-naming" name="naming"></a>
 Use CamelCase name
 
 ```java
@@ -40,26 +39,22 @@ Name for understand. When naming anything in your source code, please think it c
 - Class: use noun (e.g: `Country`, `Army`)
 
 # 2. Formatting
-<a id="markdown-formatting" name="formatting"></a>
 
 ## 2.1. Indentation
-<a id="markdown-indentation" name="indentation"></a>
 
 Use 4 spaces for indentation. The battle between tab vs space is on going, but for the sake of cross-platform IDE, please use spaces as Google chosen to use in all of their Java projects.
 
 > Eclipse default use tab character for indentation. To correct, set as follow:
 >
 > Click `Window` » `Preferences` > Expand `General` » `Editors` > Click `Text Editors` > Check `Insert spaces for tabs`.
-> 
-> Source: [this stackoverflow answer](https://stackoverflow.com/questions/407929/how-do-i-change-eclipse-to-use-spaces-instead-of-tabs)
+>
+> Source: [this Stack Overflow answer](https://stackoverflow.com/questions/407929/how-do-i-change-eclipse-to-use-spaces-instead-of-tabs)
 
 ## 2.2. Braces
-<a id="markdown-braces" name="braces"></a>
 
 Use braces at every block possible, even if there is no code or single line of code inside the block.
 
 ## 2.3. Line break
-<a id="markdown-line-break" name="line-break"></a>
 
 If a method or class have more than 3 parameters, put each parameter in a new line.
 
@@ -72,15 +67,13 @@ public int sampleMethod (
 }
 ```
 
-## 2.4. Comment and javadocs
-<a id="markdown-comment-and-javadocs" name="comment-and-javadocs"></a>
+## 2.4. Comment and javadoc
 
 Use `//` to add your comment (only when it's absolutely necessary. A clean code does not need comment).
 
-Use `/* .... */` for javadocs
+Use `/* .... */` for javadoc
 
 ## 2.5. Miscellaneous
-<a id="markdown-miscellaneous" name="miscellaneous"></a>
 
 - One statement per line
 - Line break before blocks (`if`, loops, switch, etc)
