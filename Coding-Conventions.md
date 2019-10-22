@@ -4,6 +4,9 @@ The most important rules as follow:
 
 <!-- TOC -->
 
+- [Use the Coding convention](#use-the-coding-convention)
+    - [Eclipse](#eclipse)
+    - [VSCode](#vscode)
 - [Naming](#naming)
 - [Formatting](#formatting)
     - [Indentation](#indentation)
@@ -14,7 +17,29 @@ The most important rules as follow:
 
 <!-- /TOC -->
 
-# 1. Naming
+# 1. Use the Coding convention
+
+## 1.1. Eclipse
+
+Download the file here: [Coding Convention Rule by Hunter Tran](https://gist.githubusercontent.com/huntertran/7ebbeb855aa7e234ec26922667a07cfe/raw/fee78be03e4fa2aefcd0e7d325700b05631fe207/java-convention.xml)
+
+Import to Eclipse
+
+![import code style](https://i.imgur.com/rUt87vV.png)
+
+## 1.2. VSCode
+
+For Visual Studio Code, first you need Java Extension by RedHat
+
+Then, in VSCode setting, search for `java.format.settings.url` and put in the link to the online XML file
+
+The `settings.json` should have this line:
+
+```json
+"java.format.settings.url": "https://gist.githubusercontent.com/huntertran/7ebbeb855aa7e234ec26922667a07cfe/raw/fee78be03e4fa2aefcd0e7d325700b05631fe207/java-convention.xml",
+```
+
+# 2. Naming
 Use CamelCase name
 
 ```java
@@ -38,9 +63,9 @@ Name for understand. When naming anything in your source code, please think it c
 - Interface: use adjective or noun phrases (e.g: `Readable`, `ImmutableList`)
 - Class: use noun (e.g: `Country`, `Army`)
 
-# 2. Formatting
+# 3. Formatting
 
-## 2.1. Indentation
+## 3.1. Indentation
 
 Use 4 spaces for indentation. The battle between tab vs space is on going, but for the sake of cross-platform IDE, please use spaces as Google chosen to use in all of their Java projects.
 
@@ -50,30 +75,31 @@ Use 4 spaces for indentation. The battle between tab vs space is on going, but f
 >
 > Source: [this Stack Overflow answer](https://stackoverflow.com/questions/407929/how-do-i-change-eclipse-to-use-spaces-instead-of-tabs)
 
-## 2.2. Braces
+## 3.2. Braces
 
 Use braces at every block possible, even if there is no code or single line of code inside the block.
 
-## 2.3. Line break
+## 3.3. Line break
 
 If a method or class have more than 3 parameters, put each parameter in a new line.
 
 ```java
-public int sampleMethod (
-    int param1,
-    int param2,
-    int param3) {
+@Annotation({ "Test",
+              "Test2" })
+public int sampleMethod (int param1,
+                         int param2,
+                         int param3) {
     // your code for method here
 }
 ```
 
-## 2.4. Comment and javadoc
+## 3.4. Comment and javadoc
 
 Use `//` to add your comment (only when it's absolutely necessary. A clean code does not need comment).
 
 Use `/* .... */` for javadoc
 
-## 2.5. Miscellaneous
+## 3.5. Miscellaneous
 
 - One statement per line
 - Line break before blocks (`if`, loops, switch, etc)
