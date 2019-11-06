@@ -90,12 +90,6 @@ The Unit Test classes and Test Suites is not shown in this document. As the test
    </td>
   </tr>
   <tr>
-   <td>JUnit4
-   </td>
-   <td>Junit4 for writing the test cases
-   </td>
-  </tr>
-  <tr>
    <td>JUnit5
    </td>
    <td>Junit5 for writing the test cases and test suites
