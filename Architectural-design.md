@@ -67,7 +67,7 @@
 
 The game modules have been separated using both folders and separation of task. The figure-1 describes the top level view of the folder structure. We have followed the base Model View Controller (MVC) architecture. All concerned tasks have also been separated by folders and subfolders.
 
-
+![folder](https://github.com/huntertran/soen6441-riskgame/blob/master/doc/Architectural%20design%20of%20the%20game%20Build%202%20Folder.png)
 
 The top folder “src” contains only one file “App.java” which contains the _main _function to run the game. The “commands” folder is concerned with comparable game and map commands which can be edited from the files contained in this folder, the code base does not need to change for modification of commands. The “Controllers” folder is very important which controls and contains all major methods. “Enums” folder contains iterateable objects concerned with the game. “Map” folder has two different types of files “*.map” containing predefined map criterias and “.bmp” hold the images of the predefined map. The “Models” folder contains all the objects related to the game except the Singleton objects which is located in the “Singleton” folder. The “Models folder also holds a subfolder named “commands” which contains all the methods necessary for the game rules. The “utils” folder contain helper method such as the class “Parser” which helps perse command line instructions. All the files list is provided at the end of the document along with variable names and methods.
 
