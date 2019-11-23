@@ -12,7 +12,7 @@ SYSTEM ARCHITECTURAL
 # 1. Player command handle
 <a id="markdown-player-command-handle" name="player-command-handle"></a>
 
-The game start with a while loop to wait for player command
+The game start with a while loop to wait for the player command
 
 [[out/Architectural Diagrams/General/general.svg]]
 
@@ -24,4 +24,4 @@ The game start with a while loop to wait for player command
 
 > For detail diagram of each model, please head to javadoc of models at [model package summary](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/package-summary.html)
 
-[[docs/javadocs/soen6441riskgame/models/package-summary.svg]]
+[[https://github.com/huntertran/soen6441-riskgame/blob/master/docs/javadocs/soen6441riskgame/models/package-summary.svg]]
