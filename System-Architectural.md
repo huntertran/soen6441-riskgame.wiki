@@ -12,3 +12,4 @@ SYSTEM ARCHITECTURAL
 
 The game start with a while loop to wait for player command
 
+![general](./out/Architectural Diagrams/General/general.svg)

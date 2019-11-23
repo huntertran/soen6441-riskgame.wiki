@@ -1,0 +1,11 @@
+@startuml general
+
+start
+:start the game;
+while (read user command) is (game command)
+    :jump to command;
+    :wait for next command input;
+endwhile (exit)
+stop
+
+@enduml
