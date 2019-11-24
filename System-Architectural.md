@@ -12,6 +12,7 @@ SYSTEM ARCHITECTURAL
     - [2.2. Controllers](#22-controllers)
     - [2.3. Views](#23-views)
 - [3. GameBoard Singleton](#3-gameboard-singleton)
+- [4. Utilities](#4-utilities)
 
 <!-- /TOC -->
 
@@ -64,3 +65,22 @@ This class can print the game output to another PrintStream other than the `stan
 
 The game using Singleton Pattern to implement game board.
 
+[[https://github.com/huntertran/soen6441-riskgame/blob/master/docs/javadocs/soen6441riskgame/singleton/package-summary.svg]]
+
+The singleton [`GameBoard`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoard.html) contains static instance of these classes:
+
+1. [`GameBoardMap`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardMap.html): hold data for map (countries, continents, borders, etc)
+2. [`GameBoardPlayer`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardPlayer.html): hold data for players
+3. [`GameBoardPlaying`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardPlaying.html): hold playing data (attacking country, defending country, etc)
+
+The 3 class above implement [`Resetable`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/Resettable.html) interface, meaning they can be reset to it original state
+
+# 4. Utilities
+<a id="markdown-utilities" name="utilities"></a>
+
+To help development process, some utilities has been extracted to static methods:
+
+1. [`ConsolePrinter`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/ConsolePrinter.html): help print the output in an appropriate format
+2. [`GraphChecker`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/GraphChecker.html): implement connected graph algorithm to check for a graph or mini graph is connected or not
+3. [`GameHelper`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/GameHelper.html): contains helper methods for playing the game
+3. [`Parser`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/Parser.html): check and parse user input
