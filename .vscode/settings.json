@@ -3,6 +3,8 @@
         "SOEN",
         "Serializers",
         "apidocs",
+        "deserialize",
+        "gson",
         "javadoc",
         "nedit",
         "riskgame",
