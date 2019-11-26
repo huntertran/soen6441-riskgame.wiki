@@ -23,7 +23,7 @@ a file called `soen6441riskgame-[version]-SNAPSHOT.jar` will be created in `\tar
 To run the project (with or without commands and args)
 
 ```s
-# change directory to target folder, or the folder contain the compiled .jar file
+# change directory to target folder, or the folder contains the compiled .jar file
 
 cd target
 
@@ -35,7 +35,7 @@ java -jar .\soen6441riskgame-[version]-SNAPSHOT.jar [your_command] [your_args]
 # 2. Generate the javadoc
 <a id="markdown-generate-the-javadoc" name="generate-the-javadoc"></a>
 
-The javadoc command require git submodules to be cloned
+The javadoc command requires git submodules to be cloned
 
 If you've already cloned the repo:
 
@@ -58,7 +58,7 @@ mvn -f plugins/uml-java-doclet/pom.xml clean install
 mvn javadoc:javadoc
 ```
 
-The javadoc files will be generated at `\docs\javadocs`. When you commit the newly created files to github, they will be deployed to the project home page
+The javadoc files will be generated at `\docs\javadocs`. When you commit the newly created files to GitHub, they will be deployed to the project home page
 
 # 3. Other commands
 <a id="markdown-other-commands" name="other-commands"></a>
