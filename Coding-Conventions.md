@@ -29,7 +29,7 @@ Import to Eclipse
 
 ## 1.2. VSCode
 
-For Visual Studio Code, first you need Java Extension by RedHat
+For Visual Studio Code, first, you need Java Extension by RedHat
 
 Then, in VSCode setting, search for `java.format.settings.url` and put in the link to the online XML file
 
@@ -57,7 +57,7 @@ public class SampleClassName() {
 
 No abbreviation, no snake_case naming, no Hungarian notation
 
-Name for understand. When naming anything in your source code, please think it carefully and use clearly understandable words.
+Name for understanding. When naming anything in your source code, please think carefully and use clearly understandable words.
 
 - Method: use verb (e.g: `subtractArmy()`)
 - Interface: use adjective or noun phrases (e.g: `Readable`, `ImmutableList`)
@@ -67,7 +67,7 @@ Name for understand. When naming anything in your source code, please think it c
 
 ## 3.1. Indentation
 
-Use 4 spaces for indentation. The battle between tab vs space is on going, but for the sake of cross-platform IDE, please use spaces as Google chosen to use in all of their Java projects.
+Use 4 spaces for indentation. The battle between tab vs space is ongoing, but for the sake of cross-platform IDE, please use spaces as Google chose to use in all of their Java projects.
 
 > Eclipse default use tab character for indentation. To correct, set as follow:
 >
@@ -77,11 +77,11 @@ Use 4 spaces for indentation. The battle between tab vs space is on going, but f
 
 ## 3.2. Braces
 
-Use braces at every block possible, even if there is no code or single line of code inside the block.
+Use braces at every block possible, even if there is no code or a single line of code inside the block.
 
 ## 3.3. Line break
 
-If a method or class have more than 3 parameters, put each parameter in a new line.
+If a method or class has more than 3 parameters, put each parameter in a new line.
 
 ```java
 @Annotation({ "Test",
