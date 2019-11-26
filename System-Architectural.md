@@ -19,7 +19,7 @@ SYSTEM ARCHITECTURAL
 # 1. Player command handle
 <a id="markdown-player-command-handle" name="player-command-handle"></a>
 
-The game start with a while loop to wait for the player command
+The game starts with a while loop to wait for the player command
 
 [[out/Architectural Diagrams/General/general.svg]]
 
@@ -36,7 +36,7 @@ The game start with a while loop to wait for the player command
 ### 2.1.1. Commands
 <a id="markdown-commands" name="commands"></a>
 
-Static classes that contains all the map and game commands. When comparing commands, use these static value for consistent.
+Static classes that contain all the map and game commands. When comparing commands, use these static values for consistent.
 
 ### 2.1.2. Serializers
 <a id="markdown-serializers" name="serializers"></a>
@@ -46,7 +46,7 @@ The class [`SerializableGame`](https://huntertran.github.io/soen6441-riskgame/ja
 ### 2.1.3. Strategies
 <a id="markdown-strategies" name="strategies"></a>
 
-This folder to group all game playing strategies and it's `IStrategy` interface, using `Strategy Pattern`.
+This folder to group all game playing strategies and it's `Strategy` interface, using `Strategy Pattern`.
 
 ## 2.2. Controllers
 <a id="markdown-controllers" name="controllers"></a>
@@ -56,29 +56,29 @@ The controllers control the game logic and call the corresponding methods in mod
 ## 2.3. Views
 <a id="markdown-views" name="views"></a>
 
-To separate each views, the views extends abstract class [`SeparatedView`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/views/SeparatedView.html).
+To separate each view, the views extend abstract class [`SeparatedView`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/views/SeparatedView.html).
 
 This class can print the game output to another PrintStream other than the `standard` print stream at `System.out`
 
 # 3. GameBoard Singleton
 <a id="markdown-gameboard-singleton" name="gameboard-singleton"></a>
 
-The game using Singleton Pattern to implement game board.
+The game using Singleton Pattern to implement the game board.
 
 [[https://github.com/huntertran/soen6441-riskgame/blob/master/docs/javadocs/soen6441riskgame/singleton/package-summary.svg]]
 
-The singleton [`GameBoard`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoard.html) contains static instance of these classes:
+The singleton [`GameBoard`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoard.html) contains the static instance of these classes:
 
 1. [`GameBoardMap`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardMap.html): hold data for map (countries, continents, borders, etc)
 2. [`GameBoardPlayer`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardPlayer.html): hold data for players
 3. [`GameBoardPlaying`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/GameBoardPlaying.html): hold playing data (attacking country, defending country, etc)
 
-The 3 class above implement [`Resetable`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/Resettable.html) interface, meaning they can be reset to it original state
+The 3 class above implement [`Resetable`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/singleton/Resettable.html) interface, meaning they can be reset to its original state
 
 # 4. Utilities
 <a id="markdown-utilities" name="utilities"></a>
 
-To help development process, some utilities has been extracted to static methods:
+To help the development process, some utilities have been extracted to static methods:
 
 1. [`ConsolePrinter`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/ConsolePrinter.html): help print the output in an appropriate format
 2. [`GraphChecker`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/GraphChecker.html): implement connected graph algorithm to check for a graph or mini graph is connected or not
