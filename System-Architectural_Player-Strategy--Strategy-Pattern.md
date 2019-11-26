@@ -42,9 +42,9 @@ To generalize the common part, I use the `default` methods on interface. You can
 ## 2.2. The Cheater Strategy
 <a id="markdown-the-cheater-strategy" name="the-cheater-strategy"></a>
 
-The [Cheater](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/CheaterStrategy.html) strategy don't even care about picking one country to do its actions. That's why its implementation is a bit different than others.
+The [Cheater](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/CheaterStrategy.html) strategy don't even care about picking one country to do its actions. That's why its implementation is a bit different than the others.
 
-The tricky one is populating all the country to reinforce or fortify, which is extracted to 2 methods: `getFortifyFromCountry` and `getCountriesToFortify`
+The tricky one is populating all the country to reinforce or fortify, which is extracted into 2 methods: `getFortifyFromCountry` and `getCountriesToFortify`
 
 ## 2.3. StrategyName enum
 <a id="markdown-strategyname-enum" name="strategyname-enum"></a>
