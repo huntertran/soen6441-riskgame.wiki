@@ -13,6 +13,8 @@ SYSTEM ARCHITECTURAL
     - [2.3. Views](#23-views)
 - [3. GameBoard Singleton](#3-gameboard-singleton)
 - [4. Utilities](#4-utilities)
+    - [4.1. Map utilities](#41-map-utilities)
+    - [4.2. Presenter](#42-presenter)
 
 <!-- /TOC -->
 
@@ -51,12 +53,18 @@ This folder to group all game playing strategies and it's `Strategy` interface, 
 ## 2.2. Controllers
 <a id="markdown-controllers" name="controllers"></a>
 
+[[https://github.com/huntertran/soen6441-riskgame/blob/master/docs/javadocs/soen6441riskgame/controllers/package-summary.svg]]
+
 The controllers control the game logic and call the corresponding methods in models
+
+Specially, the TournamentController have an instance of GameController, because TournamentController need to call some methods in GameController to control the game automatically
 
 ## 2.3. Views
 <a id="markdown-views" name="views"></a>
 
 To separate each view, the views extend abstract class [`SeparatedView`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/views/SeparatedView.html).
+
+[[./docs/javadocs/soen6441riskgame/views/package-summary.svg]]
 
 This class can print the game output to another PrintStream other than the `standard` print stream at `System.out`
 
@@ -84,3 +92,13 @@ To help the development process, some utilities have been extracted to static me
 2. [`GraphChecker`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/GraphChecker.html): implement connected graph algorithm to check for a graph or mini graph is connected or not
 3. [`GameHelper`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/GameHelper.html): contains helper methods for playing the game
 3. [`Parser`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/utils/Parser.html): check and parse user input
+
+## 4.1. Map utilities
+<a id="markdown-map-utilities" name="map-utilities"></a>
+
+The folder `utils/map` is to implement Adapter pattern for Map reader. Head to [Load and Save map - Adapter Pattern](./System-Architectural_Load-and-Save-map--Adapter-Pattern) wiki for more details.
+
+## 4.2. Presenter
+<a id="markdown-presenter" name="presenter"></a>
+
+The folder `utils.presenter` is to implement separated views for Observers. Head to [Observe Changes in Model](./System-Architectural_Observe-Changes-in-Models) wiki for more details
