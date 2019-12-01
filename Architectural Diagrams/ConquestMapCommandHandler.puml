@@ -1,0 +1,16 @@
+@startuml conquest_map_command_handler
+floating note left
+    both ConquestMapReadable 
+    and DominationMapReadable instance is created 
+end note
+start
+    :read map command from user;
+if (is conquest map type?) then (yes)
+    :call funtions from ConquestMapReadable;
+else (no)
+    :call funtions from DominationMapReadable;
+endif
+
+stop
+
+@enduml
