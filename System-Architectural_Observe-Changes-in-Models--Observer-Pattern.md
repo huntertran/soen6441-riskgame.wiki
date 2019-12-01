@@ -16,7 +16,7 @@ OBSERVE CHANGES IN MODELS - OBSERVER PATTERN
 
 The `Country`, `Player` and `Continent` class extends the `Observable` class, and implement `Viewable` interface.
 
-[[./out/Architectural Diagrams/Observers/observers.svg]]
+[[out/Architectural Diagrams/Observers/observers.svg]]
 
 For changes that you need to notify users, call Observable class methods as follow
 
