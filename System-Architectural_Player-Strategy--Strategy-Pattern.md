@@ -26,12 +26,18 @@ The player's strategy implementation, of course, use the `Strategy Pattern`
 ## 2.1. Strategy Interface
 <a id="markdown-strategy-interface" name="strategy-interface"></a>
 
-For each turn, a player has to do 3 things:
-1. Reinforce
-2. Attack
-3. Fortify
+For each turn, a player has to do 4 things:
+1. Exchange Cards
+2. Reinforce
+3. Attack
+4. Fortify
 
-To simulate a player, the [`Strategy`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html) interface register all 3 action, with some default method:
+To simulate a player, the [`Strategy`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html) interface register many actions, with some default method:
+- [`reinforce(Country countryToReinforce, int numberOfArmies)`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#reinforce-soen6441riskgame.models.Country-int-)
+- [`attack(Country attackingCountry, Country defendingCountry, int numberOfDice)`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#attack-soen6441riskgame.models.Country-soen6441riskgame.models.Country-int-)
+- [`attackEnd()`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#attackEnd--)
+- [`attackMove(int army)`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#attackMove-int-)
+- [`exchangeCards(Player player)`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#exchangeCards-soen6441riskgame.models.Player-)
 - [`fortify(Country fromCountry, Country toCountry, int armiesAmount)`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#fortify-soen6441riskgame.models.Country-soen6441riskgame.models.Country-int-)
 - [`fortifyNone()`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/models/strategies/Strategy.html#fortifyNone--)
 
