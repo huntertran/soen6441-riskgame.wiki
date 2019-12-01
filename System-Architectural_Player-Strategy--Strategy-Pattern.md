@@ -55,4 +55,4 @@ The tricky one is populating all the country to reinforce or fortify, which is e
 ## 2.3. StrategyName enum
 <a id="markdown-strategyname-enum" name="strategyname-enum"></a>
 
-You can read more about StrategyName enum in the architectural document of Tournament mode
+You can read more about StrategyName enum in the architectural document of [Tournament mode](./System-Architectural_Tournament-mode#22-strategy-names)
