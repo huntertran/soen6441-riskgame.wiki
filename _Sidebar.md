@@ -5,7 +5,7 @@
   * [Map](./Map)
     * [Connected Graph Validation Unit Test](./Map_Connected-Graph-Validation-Unit-Test)
   * [System Architectural](./System-Architectural)
-    * [Observe Changes in Models](./System-Architectural_Observe-Changes-in-Models)
+    * [Observe Changes in Models](./System-Architectural_Observe-Changes-in-Models--Observer-Pattern)
     * [Save Load - Builder Pattern](./System-Architectural_Save-Load---Builder-Pattern)
     * [Player Strategy - Strategy Pattern](./System-Architectural_Player-Strategy--Strategy-Pattern)
     * [Load and Save map - Adapter Pattern](./System-Architectural_Load-and-Save-map--Adapter-Pattern)
