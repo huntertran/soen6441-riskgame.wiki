@@ -64,7 +64,7 @@ Specially, the TournamentController have an instance of GameController, because 
 
 To separate each view, the views extend abstract class [`SeparatedView`](https://huntertran.github.io/soen6441-riskgame/javadocs/soen6441riskgame/views/SeparatedView.html).
 
-[[./docs/javadocs/soen6441riskgame/views/package-summary.svg]]
+[[https://github.com/huntertran/soen6441-riskgame/blob/master/docs/javadocs/soen6441riskgame/views/package-summary.svg]]
 
 This class can print the game output to another PrintStream other than the `standard` print stream at `System.out`
 
