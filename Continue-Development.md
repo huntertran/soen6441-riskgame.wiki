@@ -4,7 +4,7 @@ Continue Development
 <!-- TOC -->
 
 - [1. Pack and run from console](#1-pack-and-run-from-console)
-- [2. Generate the javadoc](#2-generate-the-javadoc)
+- [2. Generate the javadoc [DEPRECATED]](#2-generate-the-javadoc-deprecated)
 - [3. Other commands](#3-other-commands)
 
 <!-- /TOC -->
@@ -32,8 +32,10 @@ cd target
 java -jar .\soen6441riskgame-[version]-SNAPSHOT.jar [your_command] [your_args]
 ```
 
-# 2. Generate the javadoc
-<a id="markdown-generate-the-javadoc" name="generate-the-javadoc"></a>
+# 2. Generate the javadoc [DEPRECATED]
+<a id="markdown-generate-the-javadoc-deprecated" name="generate-the-javadoc-deprecated"></a>
+
+GENERATING JAVADOC IN JAVA 13 NO LONGER REQUIRE SUBMODULE
 
 The javadoc command requires git submodules to be cloned
 
