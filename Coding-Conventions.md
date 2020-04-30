@@ -101,6 +101,6 @@ Use `/* .... */` for javadoc
 
 ## 3.5. Miscellaneous
 
-- One statement per line
+- At most one statement per line
 - Line break before blocks (`if`, loops, switch, etc)
 - Line break before `return`
